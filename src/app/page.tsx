@@ -160,6 +160,7 @@ export default function LandingPage() {
         description="Have questions or want to start your project? Reach out to us at sublimesites1@gmail.com and let's get building."
         buttons={[{ text: "Email Us", href: "mailto:sublimesites1@gmail.com" }]}
         background={{ variant: "plain" }}
+        useInvertedBackground={false}
       />
       <ContactSplitForm
       useInvertedBackground={false}
