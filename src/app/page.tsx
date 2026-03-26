@@ -3,7 +3,6 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import AboutMetric from '@/components/sections/about/AboutMetric';
-import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
 import FooterBase from '@/components/sections/footer/FooterBase';
@@ -80,6 +79,7 @@ export default function LandingPage() {
       showStepNumbers={true}
       title="Everything Your Business Needs"
       description="We provide the essential tools to help your local business thrive online, from mobile-ready design to fast, secure hosting."
+      buttons={[{ text: "Start Now", href: "#contact" }]}
     />
   </div>
 
@@ -95,6 +95,7 @@ export default function LandingPage() {
       showRating={true}
       title="Loved by Business Owners"
       description="See why hundreds of local businesses trust us with their online presence."
+      buttons={[{ text: "Join Them", href: "#contact" }]}
     />
   </div>
 
@@ -114,7 +115,7 @@ export default function LandingPage() {
       <FooterBase
       columns={[
         { title: "SublimeSites", items: [{ label: "About Us", href: "#about" }, { label: "Services", href: "#features" }] },
-        { title: "Legal", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
+        { title: "Legal", items: [{ label: "Privacy Policy", href: "/" }, { label: "Terms of Service", href: "/" }] },
       ]}
       logoText="SublimeSites"
       copyrightText="© 2025 | SublimeSites"
