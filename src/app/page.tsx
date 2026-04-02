@@ -60,9 +60,9 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Built for Growth"
       metrics={[
-        { icon: Rocket, label: "Projects Launched", value: "150+", id: "1" },
-        { icon: Users, label: "Happy Clients", value: "120+", id: "2" },
-        { icon: TrendingUp, label: "Revenue Growth", value: "40%", id: "3" },
+        { icon: Rocket, label: "Projects Launched", value: "150+" },
+        { icon: Users, label: "Happy Clients", value: "120+" },
+        { icon: TrendingUp, label: "Revenue Growth", value: "40%" },
       ]}
       metricsAnimation="slide-up"
     />
