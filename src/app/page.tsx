@@ -33,6 +33,7 @@ export default function LandingPage() {
         { name: "About", id: "about" },
         { name: "Features", id: "features" },
         { name: "Testimonials", id: "testimonials" },
+        { name: "Pricing", href: "/pricing" },
         { name: "Contact", id: "contact" },
       ]}
       brandName="SublimeSites"
